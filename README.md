@@ -44,9 +44,7 @@
 
 <div align="center">
 
-  <a href="https://github.com/c-owner">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=c-owner&theme=tokyo-night&hide_border=true&area=true&custom_title=Corner%27s%20Contribution%20Graph" alt="Corner's GitHub contribution graph" />
-  </a>
+ 
 
 </div>
 
